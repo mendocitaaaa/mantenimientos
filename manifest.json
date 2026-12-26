@@ -1,0 +1,17 @@
+{
+  "name": "Mantenimientos · Refrisur-MB",
+  "short_name": "Mantenimientos",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B4F27",
+  "theme_color": "#0B4F27",
+  "icons": [
+    {
+      "src": "icono.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
